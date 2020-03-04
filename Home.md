@@ -443,10 +443,6 @@ The coding examples presented here are for illustration purposes only. The autho
 
 <div id="copyright">
 
-![TeamB logo](../images/teamb-logo.png "TeamB logo")
-
-[![Embarcadero MVP for Delphi](../images/MVP_logo_Delphi_100x100_V3.jpg "MVP")](http://www.embarcadero.com/products/rad-studio)
-
 <span id="copy-p" class="nowrap">Copyright © 2014</span> <span class="nowrap">by Rudy Velthuis</span>
 
 <span id="date-p" class="nowrap"></span>
