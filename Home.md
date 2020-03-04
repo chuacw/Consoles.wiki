@@ -421,24 +421,6 @@ The coding examples presented here are for illustration purposes only. The autho
 
 </div>
 
-<footer>
-
-<div id="footer">
-
-<div id="validators">[![Valid HTML 5!](../images/valid-html5.png)](http://validator.w3.org/check?uri=referer) [ ![Valid CSS!](../images/valid-css.png)](http://jigsaw.w3.org/css-validator/)   <script>//<![CDATA[ w3counter(25496); //]]></script> 
-
-<noscript>
-
-[![W3Counter](https://www.w3counter.com/tracker.php?id=25496)](http://www.w3counter.com)
-
-</noscript>
-
-</div>
-
-</div>
-
-</footer>
-
 </div>
 
 <div id="copyright">
